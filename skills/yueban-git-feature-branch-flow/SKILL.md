@@ -1,6 +1,6 @@
 ---
 name: yueban-git-feature-branch-flow
-description: 'Manual only (/yueban-git-feature-branch-flow). Same-named feature branches across submodules: create, sync, commit, merge, clean up.'
+description: 'Manual only (/yueban-git-feature-branch-flow). Same-named feature branches across submodules, from create to merge.'
 disable-model-invocation: true
 allowed-tools: Bash, Skill, AskUserQuestion
 ---

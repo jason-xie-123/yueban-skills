@@ -1,6 +1,6 @@
 ---
 name: yueban-spec-loop
-description: 'Manual only (/yueban-spec-loop <goal>). Claude Code: unattended OpenSpec loop toward a goal (pick, implement, verify, archive); auto-pushes to origin.'
+description: 'Manual only (/yueban-spec-loop <goal>). Claude Code: unattended OpenSpec loop toward a goal; auto-pushes to origin.'
 disable-model-invocation: true
 allowed-tools: Bash, Read, Write, Edit, Skill, Agent, PushNotification
 ---

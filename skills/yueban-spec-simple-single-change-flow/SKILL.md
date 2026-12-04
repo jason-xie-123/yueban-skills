@@ -1,6 +1,6 @@
 ---
 name: yueban-spec-simple-single-change-flow
-description: 'Lightweight flow for one OpenSpec change: review, apply, review code, archive, commit (no push). Only when named.'
+description: 'Lightweight flow for one OpenSpec change, review to archive (commits, no push). Only when named.'
 license: MIT
 compatibility: Requires the openspec CLI (on PATH), git, and the openspec-apply-change skill (installed by `openspec init`/`openspec update`). No Workflow tool needed; works in any agent client.
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob, Skill, Agent, AskUserQuestion

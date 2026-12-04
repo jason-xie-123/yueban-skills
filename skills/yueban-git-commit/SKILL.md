@@ -1,6 +1,6 @@
 ---
 name: yueban-git-commit
-description: 'Commit with a Conventional Commits message from the diff; never pushes. Use when asked to commit or on /commit.'
+description: 'Commit with a Conventional Commits message; never pushes. Use when asked to commit or on /commit.'
 allowed-tools: Bash
 ---
 

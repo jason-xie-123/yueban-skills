@@ -1,6 +1,6 @@
 ---
 name: yueban-spec-simple-roadmap-flow
-description: 'Run a roadmap''s pending changes one by one through the lightweight flow (commits, no push). Only when named or asked for.'
+description: 'Run a roadmap''s pending changes one by one, lightweight (commits, no push). Only when named.'
 license: MIT
 compatibility: Requires the openspec CLI (on PATH), git, and the yueban-spec-simple-single-change-flow skill. No Workflow tool needed.
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob, Skill, AskUserQuestion

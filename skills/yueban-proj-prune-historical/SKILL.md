@@ -1,6 +1,6 @@
 ---
 name: yueban-proj-prune-historical
-description: 'Remove change-history narration from code comments and Markdown. Use when asked to clean up such comments.'
+description: 'Remove change-history narration from comments and Markdown. Use when asked to clean it up.'
 allowed-tools: Bash, Read, Edit, Grep, Glob, Agent, AskUserQuestion
 ---
 

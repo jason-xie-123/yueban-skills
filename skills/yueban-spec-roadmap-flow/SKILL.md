@@ -1,6 +1,6 @@
 ---
 name: yueban-spec-roadmap-flow
-description: 'Run all pending changes of a roadmap file via yueban-spec-single-change-flow (hours, commits, no push). Only on an explicit request.'
+description: 'Run a roadmap''s pending changes via yueban-spec-single-change-flow (hours, commits, no push). Only on explicit request.'
 license: MIT
 compatibility: Requires the openspec CLI (on PATH) and the yueban-spec-single-change-flow skill. This skill itself never calls Workflow directly (see allowed-tools below); yueban-spec-single-change-flow uses Workflow internally when this skill delegates each change to it via the Skill tool.
 allowed-tools: Bash, Read, Edit, Grep, Glob, Skill, AskUserQuestion

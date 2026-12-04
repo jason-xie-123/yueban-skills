@@ -1,6 +1,6 @@
 ---
 name: yueban-spec-single-change-flow
-description: 'Drive one pending OpenSpec change to done with a multi-agent workflow (commits, no push). Only on an explicit request; never infer it.'
+description: 'Multi-agent flow for one pending OpenSpec change (commits, no push). Only on explicit request; never infer it.'
 license: MIT
 compatibility: 'Requires the openspec CLI (on PATH), git, the openspec-apply-change skill at .claude/skills/openspec-apply-change/SKILL.md (installed by `openspec init`/`openspec update`; invoked via the Skill tool, e.g. `Skill({skill: "openspec-apply-change"})` — do not confuse with the built-in opsx:apply skill), the AskUserQuestion tool, and the Workflow tool (multi-agent orchestration).'
 allowed-tools: Bash, Read, Edit, Grep, Glob, Skill, Workflow, AskUserQuestion

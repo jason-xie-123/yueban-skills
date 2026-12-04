@@ -1,6 +1,6 @@
 ---
 name: yueban-docs-format-conversion
-description: 'Manual only (/yueban-docs-format-conversion). Convert html/docx/xlsx/pdf under docs/ to md or pdf without losing content.'
+description: 'Manual only (/yueban-docs-format-conversion). Convert html/docx/xlsx/pdf under docs/ to md or pdf.'
 disable-model-invocation: true
 allowed-tools: Bash, Read, Write, Edit, Grep, Glob, AskUserQuestion
 ---

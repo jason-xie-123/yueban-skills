@@ -1,6 +1,6 @@
 ---
 name: yueban-git-safe-sync
-description: 'Manual only (/yueban-git-safe-sync). Pull, push, merge or open PRs with submodules on the parent''s branch.'
+description: 'Manual only (/yueban-git-safe-sync). Pull, push, merge or open PRs across submodules.'
 disable-model-invocation: true
 allowed-tools: Bash
 ---
