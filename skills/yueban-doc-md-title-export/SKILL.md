@@ -1,6 +1,6 @@
 ---
 name: yueban-doc-md-title-export
-description: 仅当用户明确指名此技能时使用（例如"用 yueban-doc-md-title-export 处理一下"/ "/yueban-doc-md-title-export" / "跑一下标题清理+PDF导出流程"）。不要根据任务内容自动选用——即使任务高度匹配 markdown 标题清理/文件名校验/md 转 PDF 场景，也需要用户明确调用。
+description: 'Clean up the title and filename of one Markdown file and export it to PDF. Only when named.'
 ---
 
 # yueban-doc-md-title-export · Markdown 标题清理 + 文件名检查 + PDF 导出

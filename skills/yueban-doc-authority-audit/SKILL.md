@@ -1,6 +1,6 @@
 ---
 name: yueban-doc-authority-audit
-description: 仅当用户明确指名此技能时使用（例如"用 yueban-doc-authority-audit 处理一下"/ "/yueban-doc-authority-audit" / "跑一下对官方来源的审计流程" / "跑一下四维度审计流程" / "跑一下多轮审计修复流程"）。触发后默认执行多轮（最多3轮）并行四维度审计+主agent仲裁修复的闭环，不是仅报告不改。不要根据任务内容自动选用——即使任务高度匹配文档审计/逐字比对/官方来源比对场景，也需要用户明确调用。
+description: 'Four-dimension audit of a document against official sources, up to 3 rounds; fixes it, not only a report. Only when named.'
 ---
 
 # yueban-doc-authority-audit · 对照官方权威来源的四维度文档审计
