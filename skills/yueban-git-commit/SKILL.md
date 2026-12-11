@@ -141,6 +141,7 @@ Analyze the diff and determine:
 - **Type**: What category of change is this?
 - **Scope**: Which module/area is affected?
 - **Description**: A one-line description of the change (present tense, imperative mood, < 72 chars)
+- **Issue references**: when the change fixes or works on a tracked issue (named in the conversation or the task, in the branch name, or in the project's notes), name it in a footer, one line per issue. Use the form the project's instructions prescribe (`AGENTS.md`, `CLAUDE.md`, `CONTRIBUTING.md`), as release tooling may read it to tell which issues a release shipped. Without such a rule, write `Refs: #N`, or `Refs: owner/repo#N` when the issues live in another repository than the commit (a submodule, say), where a bare `#N` points at the commit's own repository. Use a closing keyword (`Closes`, `Fixes`, `Resolves`) only when the project wants an issue closed as soon as the commit reaches the default branch, which is before the change is released or verified. Never guess a number: when it is unclear which issue the change is for, ask.
 
 ### 4. Perform the commit
 
@@ -214,7 +215,7 @@ The shell snippets in this file are exercised by `scripts/selftest.sh` (throwawa
 - Each commit should contain exactly one logical change
 - Write in English by default: `add log aggregation script`, not a mixed-language description
 - Use present tense, imperative mood: `fix parsing crash`, not `fixed parsing crash`
-- Link issues: `Closes #123`, `Refs #456`
+- Reference the issue a change is for in the project's form (step 3); no closing keyword unless the project wants one
 - Keep the description under 72 characters
 
 ## Git safety protocol
